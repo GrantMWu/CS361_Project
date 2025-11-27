@@ -21,6 +21,7 @@ def get_recipes(ingredients):
         return None
 
 
+
 def get_recipe_info(id):
     endpoint = f"{BASE_URL}/recipes/{id}/information"
     params = {
@@ -30,6 +31,8 @@ def get_recipe_info(id):
 
     response = requests.get(endpoint, params=params)
     data = response.json()
+
+    print(data)
 
     return data
 
